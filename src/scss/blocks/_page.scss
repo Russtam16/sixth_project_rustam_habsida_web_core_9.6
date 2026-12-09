@@ -1,0 +1,68 @@
+@use '../variables' as vars;
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  color: vars.$text;
+  background: vars.$background;
+  font-family: 'TT Lakes', Arial, sans-serif;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+
+body.page--menu-open {
+  overflow: hidden;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  color: inherit;
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+.page {
+  min-height: 100vh;
+}
+
+.page__content {
+  min-width: 0;
+}
+
+@media (min-width: 1120px) {
+  .page {
+    display: flex;
+    max-width: 1440px;
+    margin: 0 auto;
+  }
+
+  .page__content {
+    flex: 1;
+    min-width: 0;
+  }
+}

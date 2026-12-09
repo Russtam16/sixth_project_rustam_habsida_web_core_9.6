@@ -1,0 +1,233 @@
+@use '../variables' as vars;
+
+.content-section {
+  padding: 20px 16px 24px;
+  border-top: 1px solid vars.$mint;
+  background: vars.$background;
+
+  &__inner {
+    max-width: 1080px;
+    margin: 0 auto;
+  }
+
+  &__title {
+    margin: 0 0 16px;
+    color: vars.$muted;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.4;
+    text-transform: uppercase;
+  }
+}
+
+.swiper {
+  overflow: hidden;
+}
+
+.swiper-wrapper {
+  display: flex;
+  align-items: stretch;
+}
+
+.swiper-slide {
+  height: auto;
+  flex-shrink: 0;
+}
+
+.brands {
+  &__slider {
+    padding-bottom: 28px;
+  }
+
+  &__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__link {
+    display: flex;
+    min-height: 72px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 16px;
+    border: 1px solid vars.$border;
+    border-radius: 6px;
+    background: vars.$surface;
+    text-decoration: none;
+    transition:
+      border-color 0.2s ease,
+      box-shadow 0.2s ease;
+
+    &:hover {
+      border-color: vars.$accent;
+      box-shadow: 0 3px 12px rgb(27 28 33 / 8%);
+    }
+
+    img:first-child {
+      display: block;
+      max-width: 150px;
+      max-height: 38px;
+      object-fit: contain;
+      object-position: left center;
+    }
+  }
+
+  &__arrow {
+    display: grid;
+    width: 40px;
+    height: 40px;
+    flex: 0 0 40px;
+    place-items: center;
+    border: 1px solid vars.$accent;
+    border-radius: 50%;
+    color: vars.$accent;
+    font-size: 28px;
+    line-height: 1;
+  }
+
+  &__pagination,
+  .swiper-pagination {
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+  }
+}
+
+.swiper-pagination-bullet {
+  width: 12px;
+  height: 12px;
+  margin: 0 !important;
+  background: #b5b6bc;
+  opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+  background: vars.$muted;
+}
+
+.show-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+
+  &__chevron {
+    color: #41f6d7;
+    font-size: 20px;
+    line-height: 1;
+    transition: transform 0.2s ease;
+  }
+
+  &[aria-expanded='true'] &__chevron {
+    transform: rotate(180deg);
+  }
+}
+
+.brands__slider--expanded,
+.services-types__slider--expanded {
+  overflow: visible;
+
+  .swiper-wrapper {
+    display: grid !important;
+    width: 100% !important;
+    gap: 12px;
+    transform: none !important;
+  }
+
+  .swiper-slide {
+    width: 100% !important;
+  }
+
+  .swiper-pagination {
+    display: none;
+  }
+}
+
+.services-types {
+  &__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__card {
+    display: flex;
+    min-height: 110px;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 16px;
+    border: 1px solid vars.$border;
+    border-radius: 6px;
+    background: vars.$surface;
+    font-size: 14px;
+    text-decoration: none;
+    transition:
+      border-color 0.2s ease,
+      box-shadow 0.2s ease;
+
+    .brands__arrow {
+      align-self: flex-end;
+    }
+
+    &:hover {
+      border-color: vars.$accent;
+      box-shadow: 0 3px 12px rgb(27 28 33 / 8%);
+    }
+  }
+}
+
+@media (min-width: 768px) {
+  .content-section {
+    padding-right: 24px;
+    padding-left: 24px;
+  }
+
+  .brands__slider,
+  .services-types__slider {
+    overflow: visible;
+  }
+
+  .brands__slider:not(.brands__slider--expanded)
+    .brands__item:nth-child(n + 9) {
+    display: none;
+  }
+
+  .brands__slider .swiper-wrapper,
+  .services-types__slider .swiper-wrapper {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    transform: none !important;
+  }
+
+  .brands__slider .swiper-slide,
+  .services-types__slider .swiper-slide {
+    width: auto !important;
+  }
+
+  .swiper-pagination {
+    display: none !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .brands__show-more,
+  .services-types__show-more {
+    display: none;
+  }
+}
+
+@media (min-width: 1120px) {
+  .content-section {
+    padding-right: 32px;
+    padding-left: 32px;
+  }
+}

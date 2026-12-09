@@ -1,0 +1,9 @@
+// Font and page basics, followed by one stylesheet per BEM block.
+@use 'fonts';
+@use 'blocks/page';
+@use 'blocks/header';
+@use 'blocks/menu';
+@use 'blocks/services';
+@use 'blocks/cards';
+@use 'blocks/prices';
+@use 'blocks/footer';

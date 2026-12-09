@@ -1,0 +1,119 @@
+@use '../variables' as vars;
+
+.prices {
+  &__table-wrap {
+    overflow-x: auto;
+  }
+
+  &__table {
+    width: 100%;
+    border-collapse: collapse;
+    background: vars.$surface;
+    font-size: 14px;
+
+    th {
+      padding: 14px 16px;
+      color: vars.$muted;
+      font-weight: 400;
+      text-align: left;
+    }
+
+    td {
+      padding: 14px 16px;
+      border-top: 1px solid vars.$border;
+    }
+  }
+
+  &__order {
+    display: inline-flex;
+    min-width: 116px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 6px 10px 6px 12px;
+    border-radius: 20px;
+    background: vars.$accent;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    text-transform: uppercase;
+
+    span {
+      font-size: 18px;
+      line-height: 1;
+    }
+  }
+
+  &__note {
+    max-width: 720px;
+    margin: 20px 0 12px;
+    font-size: 13px;
+    line-height: 1.45;
+  }
+
+  &__offer {
+    color: vars.$text;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+
+    span {
+      color: vars.$accent;
+      font-size: 20px;
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .prices {
+    &__table thead {
+      display: none;
+    }
+
+    &__table,
+    &__table tbody,
+    &__table tr,
+    &__table td {
+      display: block;
+      width: 100%;
+    }
+
+    &__table tr {
+      position: relative;
+      margin-bottom: 12px;
+      padding: 12px;
+      border-radius: 6px;
+      background: vars.$surface;
+    }
+
+    &__table td {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 6px 0;
+      border: 0;
+      font-size: 13px;
+
+      &::before {
+        color: vars.$muted;
+        content: attr(data-label);
+      }
+    }
+
+    &__table td:first-child {
+      display: block;
+      padding-bottom: 12px;
+      font-weight: 700;
+
+      &::before {
+        display: none;
+      }
+    }
+
+    &__table td:last-child {
+      justify-content: flex-end;
+      padding-top: 8px;
+    }
+  }
+}

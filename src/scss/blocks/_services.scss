@@ -1,0 +1,198 @@
+@use '../variables' as vars;
+
+.services {
+  padding: 20px 16px 24px;
+  background: vars.$surface;
+
+  &__container,
+  &__heading,
+  &__body {
+    max-width: 1080px;
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+  &__heading {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }
+
+  &__title {
+    margin: 0 0 24px;
+    padding-left: 12px;
+    border-left: 4px solid vars.$mint;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.25;
+  }
+
+  &__desktop-actions {
+    display: none;
+  }
+
+  &__navigation {
+    margin: 0 -16px 20px;
+    overflow-x: auto;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  &__list {
+    display: flex;
+    width: max-content;
+    gap: 8px;
+    margin: 0;
+    padding: 0 16px 4px;
+    list-style: none;
+  }
+
+  &__link {
+    display: block;
+    padding: 8px 12px;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    color: vars.$muted;
+    font-size: 14px;
+    text-decoration: none;
+    white-space: nowrap;
+
+    &:hover,
+    &--active {
+      border-color: vars.$mint;
+      background: vars.$surface;
+    }
+  }
+
+  &__body {
+    display: grid;
+    gap: 16px;
+  }
+
+  &__description {
+    min-width: 0;
+  }
+
+  &__text {
+    margin: 0 0 14px;
+    font-size: 14px;
+    line-height: 1.45;
+  }
+
+  &__text--extra {
+    display: none;
+  }
+
+  &__description--expanded &__text--extra {
+    display: block;
+  }
+
+  &__more {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: vars.$text;
+    font-size: 14px;
+    cursor: pointer;
+
+    img {
+      width: 18px;
+      height: 18px;
+      object-fit: contain;
+    }
+  }
+
+  &__image img {
+    display: block;
+    width: 100%;
+    max-height: 340px;
+    border-radius: 6px;
+    object-fit: cover;
+  }
+
+  &__request {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: vars.$text;
+    font-size: 14px;
+    text-decoration: none;
+
+    img {
+      width: 40px;
+      height: 40px;
+    }
+  }
+}
+
+@media (min-width: 768px) {
+  .services {
+    padding-right: 24px;
+    padding-left: 24px;
+
+    &__navigation {
+      margin-right: -24px;
+      margin-left: -24px;
+    }
+
+    &__list {
+      padding-right: 24px;
+      padding-left: 24px;
+    }
+
+    &__body {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      align-items: start;
+      gap: 32px;
+    }
+  }
+}
+
+@media (min-width: 1120px) {
+  .services {
+    padding: 28px 32px 36px;
+
+    &__heading {
+      align-items: flex-start;
+      justify-content: space-between;
+    }
+
+    &__title {
+      margin-bottom: 20px;
+      border-left: 0;
+      font-size: 28px;
+    }
+
+    &__desktop-actions {
+      display: flex;
+      gap: 24px;
+    }
+
+    &__navigation {
+      margin: 0 0 20px;
+      overflow: visible;
+    }
+
+    &__list {
+      width: 100%;
+      flex-wrap: wrap;
+      gap: 4px;
+      padding: 0;
+    }
+
+    &__body {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 32px;
+    }
+
+    &__text--extra {
+      display: block;
+    }
+  }
+}
