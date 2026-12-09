@@ -1,0 +1,428 @@
+<!doctype html><html lang=ru><head><meta charset=UTF-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=theme-color content=#f8f8f8><title>CPS — ремонт техники</title><script defer src=js/bundle.js></script><link href=style.css rel=stylesheet></head><body>
+    <div class=page>
+      <aside class=menu id=site-menu aria-label="Главное меню">
+        <div class=menu__top>
+          <a class=menu__logo href=#top aria-label="CPS — на главную">CPS</a>
+          <button class=menu__close type=button aria-label="Закрыть меню">
+            ×
+          </button>
+          <a class=menu__search href=#services aria-label="Поиск по сайту">
+            <span></span>
+          </a>
+        </div>
+
+        <nav class=menu__navigation aria-label="Разделы сайта">
+          <ul class=menu__list>
+            <li class=menu__item>
+              <a class=menu__link href=#services>Ремонт техники</a>
+            </li>
+            <li class=menu__item>
+              <a class="menu__link menu__link--active" href=#services>
+                Услуги и сервисы
+              </a>
+            </li>
+            <li class=menu__item>
+              <a class=menu__link href=#services>Корпоративным клиентам</a>
+            </li>
+            <li class=menu__item>
+              <a class=menu__link href=#services>Продавцам техники</a>
+            </li>
+            <li class=menu__item>
+              <a class=menu__link href=#services>Партнёрам</a>
+            </li>
+            <li class=menu__item>
+              <a class=menu__link href=#services>Производителям</a>
+            </li>
+            <li class=menu__item>
+              <a class=menu__link href=#contacts>
+                Наши сервисные центры
+              </a>
+            </li>
+            <li class=menu__item>
+              <a class=menu__link href=#contacts>Контакты</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class=menu__bottom>
+          <div class=menu__actions>
+            <a class=icon-button href=tel:88008908900 aria-label=Позвонить>
+              <img src=./img/call.svg alt>
+            </a>
+            <a class=icon-button href=mailto:mail@cps.com aria-label=Написать>
+              <img src=./img/chat.svg alt>
+            </a>
+            <a class=icon-button href=#contacts aria-label=Профиль>
+              <img src=./img/profile.svg alt>
+            </a>
+          </div>
+
+          <a class=menu__email href=mailto:mail@cps.com>mail@cps.com</a>
+          <a class=menu__phone href=tel:88008908900>8 800 890 8900</a>
+
+          <div class=menu__languages aria-label="Выбрать язык">
+            <button class="menu__language menu__language--active" type=button lang=ru>
+              RU
+            </button>
+            <button class=menu__language type=button lang=en>EN</button>
+            <button class=menu__language type=button lang=zh>CH</button>
+          </div>
+        </div>
+      </aside>
+
+      <div class=menu-overlay data-menu-close></div>
+
+      <div class=page__content id=top>
+        <header class=header>
+          <div class=header__mobile>
+            <button class=header__menu type=button aria-label="Открыть меню" aria-expanded=false aria-controls=site-menu>
+              <img src=./img/burger.svg alt>
+            </button>
+
+            <a class=header__logo href=#top aria-label="CPS — на главную">
+              CPS
+            </a>
+
+            <div class=header__actions>
+              <a class=icon-button href=tel:88008908900 aria-label=Позвонить>
+                <img src=./img/call.svg alt>
+              </a>
+              <a class=icon-button href=mailto:mail@cps.com aria-label=Написать>
+                <img src=./img/chat.svg alt>
+              </a>
+              <a class=icon-button href=#contacts aria-label=Профиль>
+                <img src=./img/profile.svg alt>
+              </a>
+            </div>
+          </div>
+        </header>
+
+        <main class=main>
+          <section class=services id=services>
+            <div class=services__container>
+              <div class=services__heading>
+                <h1 class=services__title>Услуги и сервисы</h1>
+
+                <div class=services__desktop-actions>
+                  <a class=services__request href=mailto:mail@cps.com>
+                    Оставить заявку
+                    <img src=./img/repair.svg alt>
+                  </a>
+                  <a class=services__request href=#prices>
+                    Статус ремонта
+                    <img src=./img/checkstatus.svg alt>
+                  </a>
+                </div>
+              </div>
+
+              <nav class=services__navigation aria-label=Услуги>
+                <ul class=services__list>
+                  <li class=services__item>
+                    <a class="services__link services__link--active" href=#brands>
+                      Ремонтируемые бренды
+                    </a>
+                  </li>
+                  <li class=services__item>
+                    <a class=services__link href=#services-types>
+                      Дополнительные услуги
+                    </a>
+                  </li>
+                  <li class=services__item>
+                    <a class=services__link href=#prices>Цены на услуги</a>
+                  </li>
+                  <li class=services__item>
+                    <a class=services__link href=#contacts>
+                      Адреса сервисных центров
+                    </a>
+                  </li>
+                  <li class=services__item>
+                    <a class=services__link href=#contacts>
+                      Специальные цены
+                    </a>
+                  </li>
+                  <li class=services__item>
+                    <a class=services__link href=#contacts>Отзывы</a>
+                  </li>
+                </ul>
+              </nav>
+
+              <div class=services__body>
+                <div class=services__description>
+                  <p class=services__text>
+                    Мы являемся авторизованным сервисным центром по ремонту
+                    техники Dell. Только у нас вы можете отремонтировать свой
+                    ноутбук Dell с официальной гарантией производителя.
+                  </p>
+                  <p class="services__text services__text--extra">
+                    Мы успешно работаем с 1992 года и заслужили репутацию
+                    надёжного партнёра. Мы гордимся тем, что к нам обращаются за
+                    рекомендациями и помощью.
+                  </p>
+                  <button class=services__more type=button aria-expanded=false>
+                    <img src=./img/expand.svg alt>
+                    <span>Читать далее</span>
+                  </button>
+                </div>
+
+                <div class=services__image>
+                  <img src=./img/cps-photo.jpg alt="Вывеска сервисного центра CPS">
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="content-section brands" id=brands>
+            <div class=content-section__inner>
+              <h2 class=content-section__title>
+                Ремонт техники различных брендов
+              </h2>
+
+              <div class="swiper brands__slider">
+                <ul class="swiper-wrapper brands__list">
+                  <li class="swiper-slide brands__item">
+                    <a class=brands__link href=#prices aria-label=Lenovo>
+                      <img src=./img/lenovo.svg alt=Lenovo>
+                      <span class=brands__arrow aria-hidden=true>›</span>
+                    </a>
+                  </li>
+                  <li class="swiper-slide brands__item">
+                    <a class=brands__link href=#prices aria-label=Samsung>
+                      <img src=./img/samsung.svg alt=Samsung>
+                      <span class=brands__arrow aria-hidden=true>›</span>
+                    </a>
+                  </li>
+                  <li class="swiper-slide brands__item">
+                    <a class=brands__link href=#prices aria-label=Apple>
+                      <img src=./img/apple.svg alt=Apple>
+                      <span class=brands__arrow aria-hidden=true>›</span>
+                    </a>
+                  </li>
+                  <li class="swiper-slide brands__item">
+                    <a class=brands__link href=#prices aria-label=ViewSonic>
+                      <img src=./img/viewsonic.svg alt=ViewSonic>
+                      <span class=brands__arrow aria-hidden=true>›</span>
+                    </a>
+                  </li>
+                  <li class="swiper-slide brands__item">
+                    <a class=brands__link href=#prices aria-label=Bosch>
+                      <img src=./img/bosch.svg alt=Bosch>
+                      <span class=brands__arrow aria-hidden=true>›</span>
+                    </a>
+                  </li>
+                  <li class="swiper-slide brands__item">
+                    <a class=brands__link href=#prices aria-label=HP>
+                      <img src=./img/hp.svg alt=HP>
+                      <span class=brands__arrow aria-hidden=true>›</span>
+                    </a>
+                    <li class="swiper-slide brands__item">
+                    <a class=brands__link href=#prices aria-label=HP>
+                      <img src=./img/hp.svg alt=HP>
+                      <span class=brands__arrow aria-hidden=true>›</span>
+                    </a>
+                  </li>
+                  
+                  <li class="swiper-slide brands__item">
+                    <a class=brands__link href=#prices aria-label=Acer>
+                      <img src=./img/acer.svg alt=Acer>
+                      <span class=brands__arrow aria-hidden=true>›</span>
+                    </a>
+                  </li>
+                  <li class="swiper-slide brands__item">
+                    <a class=brands__link href=#prices aria-label=Acer>
+                      <img src=./img/acer.svg alt=Acer>
+                      <span class=brands__arrow aria-hidden=true>›</span>
+                    </a>
+                  </li>
+                  <li class="swiper-slide brands__item">
+                    <a class=brands__link href=#prices aria-label=Sony>
+                      <img src=./img/sony.svg alt=Sony>
+                      <span class=brands__arrow aria-hidden=true>›</span>
+                    </a>
+                  </li>
+                  <li class="swiper-slide brands__item">
+                    <a class=brands__link href=#prices aria-label=Sony>
+                      <img src=./img/sony.svg alt=Sony>
+                      <span class=brands__arrow aria-hidden=true>›</span>
+                    </a>
+                  </li>
+                </ul>
+
+                <div class="swiper-pagination brands__pagination"></div>
+              </div>
+
+              <button class="show-more brands__show-more" type=button aria-expanded=false>
+                <span class=show-more__chevron>⌄</span>
+                <span>Показать все</span>
+              </button>
+            </div>
+          </section>
+
+          <section class="content-section services-types" id=services-types>
+            <div class=content-section__inner>
+              <h2 class=content-section__title>
+                Ремонт различных видов техники
+              </h2>
+
+              <div class="swiper services-types__slider">
+                <ul class="swiper-wrapper services-types__list">
+                  <li class="swiper-slide services-types__item">
+                    <a class=services-types__card href=#prices>
+                      <span>Ремонт ноутбуков</span>
+                      <span class=brands__arrow aria-hidden=true>›</span>
+                    </a>
+                  </li>
+                  <li class="swiper-slide services-types__item">
+                    <a class=services-types__card href=#prices>
+                      <span>Ремонт планшетов</span>
+                      <span class=brands__arrow aria-hidden=true>›</span>
+                    </a>
+                  </li>
+                  <li class="swiper-slide services-types__item">
+                    <a class=services-types__card href=#prices>
+                      <span>Ремонт ПК</span>
+                      <span class=brands__arrow aria-hidden=true>›</span>
+                    </a>
+                  </li>
+                  <li class="swiper-slide services-types__item">
+                    <a class=services-types__card href=#prices>
+                      <span>Ремонт мониторов</span>
+                      <span class=brands__arrow aria-hidden=true>›</span>
+                    </a>
+                  </li>
+                  <li class="swiper-slide services-types__item">
+                    <a class=services-types__card href=#prices>
+                      <span>Ремонт смартфонов</span>
+                      <span class=brands__arrow aria-hidden=true>›</span>
+                    </a>
+                  </li>
+                  <li class="swiper-slide services-types__item">
+                    <a class=services-types__card href=#prices>
+                      <span>Ремонт телевизоров</span>
+                      <span class=brands__arrow aria-hidden=true>›</span>
+                    </a>
+                  </li>
+                  <li class="swiper-slide services-types__item">
+                    <a class=services-types__card href=#prices>
+                      <span>Ремонт моноблоков</span>
+                      <span class=brands__arrow aria-hidden=true>›</span>
+                    </a>
+                  </li>
+                  <li class="swiper-slide services-types__item">
+                    <a class=services-types__card href=#prices>
+                      <span>Настройка программ</span>
+                      <span class=brands__arrow aria-hidden=true>›</span>
+                    </a>
+                  </li>
+                </ul>
+
+                <div class="swiper-pagination services-types__pagination"></div>
+              </div>
+
+              <button class="show-more services-types__show-more" type=button aria-expanded=false>
+                <span class=show-more__chevron>⌄</span>
+                <span>Показать все</span>
+              </button>
+            </div>
+          </section>
+
+          <section class="content-section prices" id=prices>
+            <div class=content-section__inner>
+              <h2 class=content-section__title>Цены на услуги</h2>
+
+              <div class=prices__table-wrap>
+                <table class=prices__table>
+                  <thead>
+                    <tr>
+                      <th>Ремонтные услуги</th>
+                      <th>Цена</th>
+                      <th>Срок</th>
+                      <th>
+                        <span class=visually-hidden>Заказать</span>
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td data-label="Ремонтные услуги">Диагностика</td>
+                      <td data-label=Цена>Бесплатно</td>
+                      <td data-label=Срок>30 мин</td>
+                      <td>
+                        <a class=prices__order href=mailto:mail@cps.com>
+                          Заказать <span>›</span>
+                        </a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td data-label="Ремонтные услуги">Замена дисплея</td>
+                      <td data-label=Цена>1 000 ₽</td>
+                      <td data-label=Срок>30–120 мин</td>
+                      <td>
+                        <a class=prices__order href=mailto:mail@cps.com>
+                          Заказать <span>›</span>
+                        </a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td data-label="Ремонтные услуги">
+                        Замена полифонического динамика
+                      </td>
+                      <td data-label=Цена>1 000 ₽</td>
+                      <td data-label=Срок>30–120 мин</td>
+                      <td>
+                        <a class=prices__order href=mailto:mail@cps.com>
+                          Заказать <span>›</span>
+                        </a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td data-label="Ремонтные услуги">
+                        Тестирование с выдачей технического заключения
+                      </td>
+                      <td data-label=Цена>1 000 ₽</td>
+                      <td data-label=Срок>30–120 мин</td>
+                      <td>
+                        <a class=prices__order href=mailto:mail@cps.com>
+                          Заказать <span>›</span>
+                        </a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td data-label="Ремонтные услуги">
+                        Замена программного обеспечения
+                      </td>
+                      <td data-label=Цена>1 000 ₽</td>
+                      <td data-label=Срок>30–120 мин</td>
+                      <td>
+                        <a class=prices__order href=mailto:mail@cps.com>
+                          Заказать <span>›</span>
+                        </a>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <p class=prices__note>
+                Все цены указаны с учётом НДС. Стоимость ремонта указана
+                ориентировочно и может измениться после диагностики. Для
+                получения коммерческого предложения заполните заявку.
+              </p>
+
+              <a class=prices__offer href=mailto:mail@cps.com>
+                Получить коммерческое предложение <span>›</span>
+              </a>
+            </div>
+          </section>
+        </main>
+
+        <footer class=footer id=contacts>
+          <p>© 2019 CPS</p>
+          <a href=#top>Политика конфиденциальности</a>
+          <p>
+            Информация, размещённая на сайте, не является публичной офертой
+          </p>
+        </footer>
+      </div>
+    </div>
+  
+</body></html>
