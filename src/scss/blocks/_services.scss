@@ -2,7 +2,7 @@
 
 .services {
   padding: 20px 16px 24px;
-  background: vars.$surface;
+  background: vars.$background;
 
   &__container,
   &__heading,
@@ -15,7 +15,7 @@
   &__heading {
     display: flex;
     align-items: center;
-    gap: 24px;
+    gap: 54px;
   }
 
   &__title {
@@ -62,8 +62,8 @@
 
     &:hover,
     &--active {
-      border-color: vars.$mint;
-      background: vars.$surface;
+      border-color: vars.$mint-pale;
+      background: vars.$background;
     }
   }
 
@@ -78,7 +78,7 @@
 
   &__text {
     margin: 0 0 14px;
-    font-size: 14px;
+    font-size: 16px;
     line-height: 1.45;
   }
 
@@ -100,19 +100,25 @@
     color: vars.$text;
     font-size: 14px;
     cursor: pointer;
+    transition: opacity 0.2s ease;
 
-    img {
+    &:hover,
+    &:focus-visible {
+      opacity: 0.75;
+    }
+
+    .services__more-icon {
       width: 18px;
       height: 18px;
       object-fit: contain;
     }
   }
 
-  &__image img {
+  &__photo {
     display: block;
     width: 100%;
-    max-height: 340px;
-    border-radius: 6px;
+    aspect-ratio: 535 / 309;
+    border-radius: 0;
     object-fit: cover;
   }
 
@@ -123,13 +129,38 @@
     color: vars.$text;
     font-size: 14px;
     text-decoration: none;
+    transition: opacity 0.2s ease;
 
-    img {
+    &:hover,
+    &:focus-visible {
+      opacity: 0.75;
+    }
+
+    .services__request-icon {
       width: 40px;
       height: 40px;
     }
   }
 }
+
+@media (max-width: 767px) {
+  .services__image {
+    margin: 0 -16px;
+  }
+
+  .services__photo {
+    aspect-ratio: 320 / 176;
+  }
+
+  .services__item:first-child .services__link {
+    width: 245px;
+  }
+
+  .services__more {
+    margin-top: 26px;
+  }
+}
+
 
 @media (min-width: 768px) {
   .services {
@@ -165,13 +196,13 @@
 
     &__title {
       margin-bottom: 20px;
-      border-left: 0;
+      border-left: 4px solid vars.$mint;
       font-size: 28px;
     }
 
     &__desktop-actions {
       display: flex;
-      gap: 24px;
+      gap: 54px;
     }
 
     &__navigation {
@@ -186,13 +217,15 @@
       padding: 0;
     }
 
+    &__item:first-child &__link {
+      width: 234px;
+    }
+
     &__body {
       grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
       gap: 32px;
     }
 
-    &__text--extra {
-      display: block;
-    }
+
   }
 }

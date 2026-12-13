@@ -5,6 +5,7 @@ import 'swiper/css/pagination'
 import '../scss/style.scss'
 
 const menu = document.querySelector('.menu')
+const page = document.querySelector('.page')
 const menuButton = document.querySelector('.header__menu')
 const menuCloseButton = document.querySelector('.menu__close')
 const menuOverlay = document.querySelector('.menu-overlay')
@@ -13,7 +14,7 @@ const setMenuOpen = (isOpen) => {
   if (!menu || !menuButton) return
 
   menu.classList.toggle('menu--open', isOpen)
-  document.body.classList.toggle('page--menu-open', isOpen)
+  page?.classList.toggle('page--menu-open', isOpen)
   menuButton.setAttribute('aria-expanded', String(isOpen))
   menuButton.setAttribute(
     'aria-label',

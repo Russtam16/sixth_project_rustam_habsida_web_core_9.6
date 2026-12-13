@@ -5,15 +5,26 @@
   z-index: 30;
   inset: 0 auto 0 0;
   display: flex;
-  width: min(320px, 85vw);
+  width: min(320px, 100vw);
   height: 100vh;
   flex-direction: column;
-  padding: 18px 24px 24px;
+  padding: 18px 16px 24px;
   overflow-y: auto;
   background: vars.$surface;
-  box-shadow: 16px 0 40px rgb(0 0 0 / 12%);
+  box-shadow: 16px 0 40px vars.$menu-shadow;
   transform: translateX(-110%);
   transition: transform 0.28s ease;
+
+  &__close,
+  &__search,
+  &__language {
+    transition: opacity 0.2s ease;
+
+    &:hover,
+    &:focus-visible {
+      opacity: 0.75;
+    }
+  }
 
   &--open {
     transform: translateX(0);
@@ -27,11 +38,16 @@
   }
 
   &__logo {
-    color: vars.$text;
-    font-size: 28px;
-    font-weight: 700;
-    letter-spacing: 0.04em;
-    text-decoration: none;
+    display: block;
+    width: 98px;
+    height: 52px;
+    flex: 0 0 98px;
+
+    .menu__logo-image {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
   }
 
   &__close,
@@ -44,13 +60,13 @@
     border: 0;
     border-radius: 50%;
     background: vars.$accent;
-    color: #fff;
+    color: vars.$white;
     text-decoration: none;
     cursor: pointer;
   }
 
   &__close {
-    font-size: 30px;
+    font-size: 38px;
     line-height: 1;
   }
 
@@ -58,12 +74,12 @@
     position: relative;
     margin-left: auto;
 
-    span {
+    .menu__search-icon {
       position: relative;
       display: block;
       width: 14px;
       height: 14px;
-      border: 2px solid #fff;
+      border: 2px solid vars.$white;
       border-radius: 50%;
 
       &::after {
@@ -72,7 +88,7 @@
         bottom: -3px;
         width: 6px;
         height: 2px;
-        background: #fff;
+        background: vars.$white;
         content: '';
         transform: rotate(45deg);
       }
@@ -93,8 +109,13 @@
     font-size: 16px;
     text-decoration: none;
     transition: color 0.2s ease;
+    transition: opacity 0.2s ease;
 
     &:hover,
+    &:focus-visible {
+      opacity: 0.75;
+    }
+
     &--active {
       color: vars.$muted;
     }
@@ -144,11 +165,11 @@
     padding: 0;
     border: 0;
     background: transparent;
-    color: vars.$muted;
+    color: vars.$text;
     cursor: pointer;
 
     &--active {
-      color: vars.$text;
+      color: vars.$muted;
     }
   }
 }
@@ -158,14 +179,14 @@
   z-index: 20;
   inset: 0;
   visibility: hidden;
-  background: rgb(255 255 255 / 80%);
+  background: vars.$overlay;
   opacity: 0;
   transition:
     opacity 0.28s ease,
     visibility 0.28s ease;
 }
 
-body.page--menu-open .menu-overlay {
+.page.page--menu-open .menu-overlay {
   visibility: visible;
   opacity: 1;
 }
@@ -174,10 +195,10 @@ body.page--menu-open .menu-overlay {
   .menu {
     position: sticky;
     top: 0;
-    width: 280px;
+    width: 309px;
     height: 100vh;
-    flex: 0 0 280px;
-    padding: 24px;
+    flex: 0 0 309px;
+    padding: 24px 16px;
     box-shadow: none;
     transform: none;
     transition: none;
