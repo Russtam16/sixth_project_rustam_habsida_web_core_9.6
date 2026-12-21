@@ -4,7 +4,7 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 12px;
+  gap: 16px;
   padding: 24px 16px;
   color: vars.$muted;
   font-size: 14px;
@@ -17,7 +17,7 @@
 
   &__disclaimer {
     max-width: 425px;
-    margin: 64px 0 0 auto;
+    margin: 0 0 0 auto;
     text-align: right;
   }
 
@@ -39,6 +39,8 @@
     margin-left: auto;
     text-align: center;
   }
+
+  
 }
 
 @media (min-width: 768px) {
@@ -49,9 +51,10 @@
     padding-left: 24px;
     text-align: left;
   }
-
+  
   .footer__disclaimer {
-    margin-top: 0;
+    max-width: 210px;
+    margin-left: 0;
   }
 }
 
@@ -59,5 +62,11 @@
   .footer {
     padding-right: 32px;
     padding-left: 32px;
+  }
+}
+
+@media (min-width: 1366px) {
+  .footer__disclaimer {
+    max-width: 335px;
   }
 }

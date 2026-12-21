@@ -10,31 +10,37 @@
     border-collapse: collapse;
     background: vars.$surface;
     font-size: 14px;
+  }
 
-    thead {
-      background: vars.$background;
-    }
+  &__head {
+    background: vars.$background;
+  }
 
-    th {
-      padding: 14px 16px;
-      color: vars.$muted;
-      font-weight: 400;
-      text-align: left;
-    }
+  &__head-cell {
+    padding: 14px 16px;
+    color: vars.$muted;
+    font-weight: 400;
+    text-align: left;
+  }
 
-    td {
-      padding: 14px 16px;
-      border-top: 1px solid vars.$border;
-    }
+  &__cell {
+    padding: 14px 16px;
+    border-top: 1px solid vars.$border;
+  }
+
+  &__head-cell--service,
+  &__cell--service {
+    padding-left: 24px;
   }
 
   &__order {
     display: inline-flex;
-    min-width: 116px;
+    min-width: 119px;
+    min-height: 32px;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
     gap: 8px;
-    padding: 6px 10px 6px 12px;
+    padding: 0 16px;
     border-radius: 20px;
     background: vars.$accent;
     color: vars.$white;
@@ -48,23 +54,24 @@
     &:focus-visible {
       opacity: 0.8;
     }
+  }
 
-    .prices__order-arrow {
-      font-size: 18px;
-      line-height: 1;
-    }
+  &__order-arrow {
+    width: 7px;
+    height: 9.63px;
+    background: url('../img/arrow-white.svg') center / contain no-repeat;
   }
 
   &__note {
     max-width: 420px;
-    margin: 20px 0 12px;
+    margin: 25px 0 12px;
     font-size: 13px;
     line-height: 1.45;
   }
 
   &__offer {
     color: vars.$text;
-    font-size: 14px;
+    font-size: 16px;
     font-weight: 500;
     text-decoration: none;
     transition: opacity 0.2s ease;
@@ -73,11 +80,19 @@
     &:focus-visible {
       opacity: 0.75;
     }
+  }
 
-    .prices__offer-arrow {
-      color: vars.$accent;
-      font-size: 20px;
-    }
+  &__offer-arrow {
+    display: inline-block;
+    width: 6px;
+    height: 10px;
+    margin-left: 8px;
+    background: url('../img/arrow-accent.svg') center / contain no-repeat;
+    vertical-align: middle;
+  }
+
+  &__pagination {
+    display: none;
   }
 }
 
@@ -86,49 +101,46 @@
   overflow: visible;
 }
 
-.prices__table tbody.swiper-wrapper {
+.prices__body.swiper-wrapper {
   display: table-row-group;
 }
 
-.prices__table tr.swiper-slide {
+.prices__row.swiper-slide {
   display: table-row;
   height: auto;
 }
 
-.prices__pagination {
-  display: none;
-}
-
 @media (max-width: 767px) {
   .prices {
-    &__table thead {
+    &__head {
       display: none;
     }
 
     &__table,
-    &__table tbody,
-    &__table tr,
-    &__table td {
+    &__body,
+    &__row,
+    &__cell {
       display: block;
       width: 100%;
     }
 
-    &__table tr {
+    &__row {
       position: relative;
-      margin-bottom: 12px;
+      margin-bottom: 0;
       padding: 12px;
       border-radius: 6px;
       background: vars.$surface;
     }
 
-    &__table tr.swiper-slide {
+    &__row.swiper-slide {
+      width: 260px;
       display: grid;
       grid-template-columns: minmax(0, 1fr) auto;
       column-gap: 12px;
-      row-gap: 12px;
+      row-gap: 5px;
     }
 
-    &__table td {
+    &__cell {
       display: flex;
       flex-direction: column;
       align-items: flex-start;
@@ -143,22 +155,22 @@
       }
     }
 
-    &__table td:first-child {
+    &__cell--service {
       grid-column: 1 / -1;
       padding-bottom: 0;
       font-weight: 400;
     }
 
-    &__table td:nth-child(2) {
+    &__cell--price {
       grid-column: 1 / -1;
     }
 
-    &__table td:nth-child(3) {
+    &__cell--term {
       grid-column: 1;
       grid-row: 3;
     }
 
-    &__table td:last-child {
+    &__cell--order {
       grid-column: 2;
       grid-row: 3;
       align-items: flex-end;
@@ -173,25 +185,22 @@
       background: transparent;
     }
 
-    &__table tbody.swiper-wrapper {
+    &__body.swiper-wrapper {
       display: flex;
       height: auto;
     }
 
-    &__table tfoot,
-    &__table tfoot tr,
-    &__table tfoot td {
+    &__footer,
+    &__footer-row,
+    &__footer-cell {
       display: block;
       width: 100%;
       padding: 0;
       border: 0;
     }
 
-    &__table tfoot tr {
-      margin: 0;
-      padding: 0;
-      border-radius: 0;
-      background: transparent;
+    &__footer-cell {
+      background: vars.$background;
     }
 
     &__pagination {
@@ -202,8 +211,8 @@
       margin-top: 16px;
     }
 
-    &__table tfoot td {
-      background: vars.$background;
+    &__note {
+      margin-top: 15px;
     }
   }
 
@@ -211,5 +220,42 @@
     position: static;
     transform: none;
     margin-top: 16px;
+  }
+}
+
+@media (min-width: 768px) {
+  .prices__cell {
+    border-top: 0;
+  }
+
+  .prices__footer {
+    display: none;
+  }
+
+  .prices__row + .prices__row {
+    background: linear-gradient(vars.$border, vars.$border) no-repeat 24px 0 / calc(100% - 48px) 1px;
+  }
+}
+
+@media (min-width: 1366px) {
+  .prices__table {
+    table-layout: fixed;
+  }
+
+  .prices__head-cell--service {
+    width: 45.17%;
+  }
+
+  .prices__head-cell--price {
+    width: 21.46%;
+  }
+
+  .prices__cell--order {
+    padding-right: 26px;
+    text-align: right;
+  }
+
+  .prices__note {
+    margin-top: 37px;
   }
 }

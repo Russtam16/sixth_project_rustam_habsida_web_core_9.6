@@ -79,9 +79,10 @@ readMoreButton?.addEventListener('click', () => {
 
 if (window.matchMedia('(max-width: 767px)').matches) {
   document.querySelectorAll('.swiper').forEach((slider) => {
+    const isPricesSlider = slider.classList.contains('prices__table')
     new Swiper(slider, {
       modules: [Pagination],
-      slidesPerView: 1.2,
+      slidesPerView: isPricesSlider ? 'auto' : 1.2,
       spaceBetween: 16,
       watchOverflow: true,
       pagination: {

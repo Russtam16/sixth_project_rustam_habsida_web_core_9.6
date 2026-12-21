@@ -125,11 +125,11 @@
               <div class="services__desktop-actions">
                 <a class="services__request" href="mailto:mail@cps.com">
                   Оставить заявку
-                  <img class="icon-button__image services__request-icon" src="./img/repair.svg" alt="">
+                  <img class="services__request-icon" src="./img/repair.svg" alt="">
                 </a>
                 <a class="services__request" href="#prices">
                   Статус ремонта
-                  <img class="icon-button__image services__request-icon" src="./img/checkstatus.svg" alt="">
+                  <img class="services__request-icon" src="./img/checkstatus.svg" alt="">
                 </a>
               </div>
             </div>
@@ -246,6 +246,12 @@
                     <span class="card-arrow" aria-hidden="true"></span>
                   </a>
                 </li>
+                <li class="swiper-slide brands__item">
+                  <a class="brands__link" href="#prices" aria-label="Sony">
+                    <img class="brands__logo" src="./img/sony.svg" alt="Sony">
+                    <span class="card-arrow" aria-hidden="true"></span>
+                  </a>
+                </li>
 
               </ul>
 
@@ -315,6 +321,12 @@
                     <span class="card-arrow" aria-hidden="true"></span>
                   </a>
                 </li>
+                <li class="swiper-slide services-types__item">
+                  <a class="services-types__card" href="#prices">
+                    <span>Ремонт принтеров</span>
+                    <span class="card-arrow" aria-hidden="true"></span>
+                  </a>
+                </li>
               </ul>
 
               <div class="swiper-pagination services-types__pagination"></div>
@@ -333,77 +345,71 @@
 
             <div class="prices__table-wrap">
               <table class="prices__table swiper">
-                <thead>
-                  <tr>
-                    <th>Ремонтные услуги</th>
-                    <th>Цена</th>
-                    <th>Срок</th>
-                    <th>
+                <thead class="prices__head">
+                  <tr class="prices__head-row">
+                    <th class="prices__head-cell prices__head-cell--service">Ремонтные услуги</th>
+                    <th class="prices__head-cell prices__head-cell--price">Цена</th>
+                    <th class="prices__head-cell prices__head-cell--term">Срок</th>
+                    <th class="prices__head-cell prices__head-cell--order">
                       <span class="visually-hidden">Заказать</span>
                     </th>
                   </tr>
                 </thead>
-                <tbody class="swiper-wrapper">
-                  <tr class="swiper-slide">
-                    <td data-label="Ремонтные услуги">Диагностика</td>
-                    <td data-label="Цена">Бесплатно</td>
-                    <td data-label="Срок">30 мин</td>
-                    <td>
+                <tbody class="prices__body swiper-wrapper">
+                  <tr class="prices__row swiper-slide">
+                    <td class="prices__cell prices__cell--service" data-label="Ремонтные услуги">Диагностика</td>
+                    <td class="prices__cell prices__cell--price" data-label="Цена">Бесплатно</td>
+                    <td class="prices__cell prices__cell--term" data-label="Срок">30 мин</td>
+                    <td class="prices__cell prices__cell--order">
                       <a class="prices__order" href="mailto:mail@cps.com">
-                        Заказать <span class="prices__order-arrow">›</span>
+                        Заказать <span class="prices__order-arrow" aria-hidden="true"></span>
                       </a>
                     </td>
                   </tr>
-                  <tr class="swiper-slide">
-                    <td data-label="Ремонтные услуги">Замена дисплея</td>
-                    <td data-label="Цена">1 000 ₽</td>
-                    <td data-label="Срок">30–120 мин</td>
-                    <td>
+                  <tr class="prices__row swiper-slide">
+                    <td class="prices__cell prices__cell--service" data-label="Ремонтные услуги">Замена дисплея</td>
+                    <td class="prices__cell prices__cell--price" data-label="Цена">1 000 ₽</td>
+                    <td class="prices__cell prices__cell--term" data-label="Срок">30–120 мин</td>
+                    <td class="prices__cell prices__cell--order">
                       <a class="prices__order" href="mailto:mail@cps.com">
-                        Заказать <span class="prices__order-arrow">›</span>
+                        Заказать <span class="prices__order-arrow" aria-hidden="true"></span>
                       </a>
                     </td>
                   </tr>
-                  <tr class="swiper-slide">
-                    <td data-label="Ремонтные услуги">
-                      Замена полифонического динамика
-                    </td>
-                    <td data-label="Цена">1 000 ₽</td>
-                    <td data-label="Срок">30–120 мин</td>
-                    <td>
+                  <tr class="prices__row swiper-slide">
+                    <td class="prices__cell prices__cell--service" data-label="Ремонтные услуги">Замена полифонического динамика</td>
+                    <td class="prices__cell prices__cell--price" data-label="Цена">1 000 ₽</td>
+                    <td class="prices__cell prices__cell--term" data-label="Срок">30–120 мин</td>
+                    <td class="prices__cell prices__cell--order">
                       <a class="prices__order" href="mailto:mail@cps.com">
-                        Заказать <span class="prices__order-arrow">›</span>
+                        Заказать <span class="prices__order-arrow" aria-hidden="true"></span>
                       </a>
                     </td>
                   </tr>
-                  <tr class="swiper-slide">
-                    <td data-label="Ремонтные услуги">
-                      Тестирование с выдачей технического заключения
-                    </td>
-                    <td data-label="Цена">1 000 ₽</td>
-                    <td data-label="Срок">30–120 мин</td>
-                    <td>
+                  <tr class="prices__row swiper-slide">
+                    <td class="prices__cell prices__cell--service" data-label="Ремонтные услуги">Тестирование с выдачей технического заключения</td>
+                    <td class="prices__cell prices__cell--price" data-label="Цена">1 000 ₽</td>
+                    <td class="prices__cell prices__cell--term" data-label="Срок">30–120 мин</td>
+                    <td class="prices__cell prices__cell--order">
                       <a class="prices__order" href="mailto:mail@cps.com">
-                        Заказать <span class="prices__order-arrow">›</span>
+                        Заказать <span class="prices__order-arrow" aria-hidden="true"></span>
                       </a>
                     </td>
                   </tr>
-                  <tr class="swiper-slide">
-                    <td data-label="Ремонтные услуги">
-                      Замена программного обеспечения
-                    </td>
-                    <td data-label="Цена">1 000 ₽</td>
-                    <td data-label="Срок">30–120 мин</td>
-                    <td>
+                  <tr class="prices__row swiper-slide">
+                    <td class="prices__cell prices__cell--service" data-label="Ремонтные услуги">Замена программного обеспечения</td>
+                    <td class="prices__cell prices__cell--price" data-label="Цена">1 000 ₽</td>
+                    <td class="prices__cell prices__cell--term" data-label="Срок">30–120 мин</td>
+                    <td class="prices__cell prices__cell--order">
                       <a class="prices__order" href="mailto:mail@cps.com">
-                        Заказать <span class="prices__order-arrow">›</span>
+                        Заказать <span class="prices__order-arrow" aria-hidden="true"></span>
                       </a>
                     </td>
                   </tr>
                 </tbody>
-                <tfoot>
-                  <tr>
-                    <td colspan="4">
+                <tfoot class="prices__footer">
+                  <tr class="prices__footer-row">
+                    <td class="prices__footer-cell" colspan="4">
                       <div class="swiper-pagination prices__pagination"></div>
                     </td>
                   </tr>
@@ -418,17 +424,21 @@
             </p>
 
             <a class="prices__offer" href="mailto:mail@cps.com">
-              Получить коммерческое предложение <span class="prices__offer-arrow">›</span>
+              Получить коммерческое предложение <span class="prices__offer-arrow" aria-hidden="true"></span>
             </a>
           </div>
         </section>
       </main>
 
       <footer class="footer" id="contacts">
-        <p class="footer__copyright">
+        <div class="footer__brand">
+          <p class="footer__copyright">
           © 2019 CPS
-        </p>
-        <p class="footer__credit">Разработано командой Apesong</p>
+          </p>
+          <p class="footer__credit">Разработано командой Apesong
+          </p>
+        </div>
+        
         <a class="footer__link" href="#top">Политика конфиденциальности</a>
         <p class="footer__disclaimer">
           Информация, размещённая на данной странице, не является публичной офертой

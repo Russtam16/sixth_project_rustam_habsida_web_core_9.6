@@ -103,6 +103,22 @@
   .header__divider--actions {
     display: none;
   }
+
+  .header__menu {
+    order: 1;
+  }
+
+  .header__logo {
+    order: 2;
+  }
+
+  .header__mobile > .header__divider {
+    order: 3;
+  }
+
+  .header__actions {
+    order: 4;
+  }
 }
 
 @media (min-width: 768px) {
