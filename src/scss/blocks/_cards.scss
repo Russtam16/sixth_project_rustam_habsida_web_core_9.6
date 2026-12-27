@@ -155,7 +155,7 @@
 
   &__card {
     display: flex;
-    min-height: 110px;
+    min-height: 160px;
     flex-direction: column;
     align-items: flex-start;
     justify-content: space-between;
@@ -181,10 +181,15 @@
 }
 
 .services-types__pagination {
+  bottom: 0;
   display: flex;
   justify-content: center;
   gap: 8px;
-  margin-top: 16px;
+}
+
+.services-types__slider
+  .swiper-pagination-bullets.swiper-pagination-horizontal {
+  bottom: 0;
 }
 
 .card-arrow {
